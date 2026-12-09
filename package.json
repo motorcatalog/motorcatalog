@@ -18,14 +18,14 @@
 		"check": "biome check --write ."
 	},
 	"devDependencies": {
-		"@biomejs/biome": "^2.6.8",
+		"@biomejs/biome": "^2.6.10",
 		"@tailwindcss/node": "^4.3.5",
 		"@tailwindcss/vite": "^4.3.5",
 		"axe-core": "^4.14.1",
 		"jsdom": "^31.0.1",
 		"pa11y-ci": "^5.0.0",
 		"tailwindcss": "^4.3.3",
-		"vite": "^8.3.8",
+		"vite": "^8.4.1",
 		"wait-on": "^9.5.1"
 	},
 	"allowScripts": {
