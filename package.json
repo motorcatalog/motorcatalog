@@ -22,10 +22,10 @@
 		"@tailwindcss/node": "^4.3.5",
 		"@tailwindcss/vite": "^4.3.5",
 		"axe-core": "^4.14.1",
-		"jsdom": "^31.2.0",
+		"jsdom": "^31.3.0",
 		"pa11y-ci": "^5.0.0",
 		"tailwindcss": "^4.3.3",
-		"vite": "^8.4.2",
+		"vite": "^8.4.4",
 		"wait-on": "^9.5.1"
 	},
 	"allowScripts": {
